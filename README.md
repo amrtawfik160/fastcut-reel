@@ -1,3 +1,6 @@
+<!-- moved-to-skills -->
+> **This repository has moved.** The skill now lives in [`amrtawfik160/skills`](https://github.com/amrtawfik160/skills/tree/main/skills/fastcut-reel). This repository is archived and no longer updated. Install with `npx skills add amrtawfik160/skills --skill fastcut-reel`.
+
 # fastcut-reel
 
 A [Claude Code](https://claude.com/claude-code) skill that makes vertical 9:16 reels (Instagram Reels, TikTok, Shorts) in a fast-cut style: real full-screen video clips cut on the spoken words every 1-2 seconds, big condensed words and cards on black, a running number that drops as the story goes, and jokes that come from timing, not stickers.
